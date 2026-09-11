@@ -11,7 +11,7 @@ Actuellement en Bachelor 3 à l'IPSSI, je poursuis en Mastère Cybersécurité &
 - Construction et sécurisation d'infrastructures : Proxmox VE, Windows Server, Active Directory, pfSense
 - Automatisation et CI/CD : GitHub Actions, Ansible, Docker
 - Observabilité : Zabbix, Prometheus, Grafana, Loki
-- En cours d'apprentissage : Kubernetes, Terraform, AWS (certification Cloud Practitioner)
+- En cours d'apprentissage : Kubernetes, Terraform, AWS (certification Cloud Practitioner), Azure
 
 ### Stack
 
