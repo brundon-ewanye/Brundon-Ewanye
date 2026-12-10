@@ -32,7 +32,7 @@ Passionné par les infrastructures informatiques et la cybersécurité, je m'int
 - Automatisation des infrastructures avec Ansible et Docker.
 - Expérimentation de solutions IA et de serveurs MCP appliqués aux infrastructures.
 
-🎓 **Formation :** Mastère Cybersécurité & Cloud — IPSSI.
+🎓 **Formation :** Mastère Cybersécurité & Cloud — EPITECH.
 
 **🇬🇧 English**
 
