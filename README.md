@@ -120,17 +120,16 @@ Les technologies sont rattachées aux projets où je les ai réellement utilisé
 
 ## GitHub activity
 
-Statistiques générées en direct par GitHub, sans valeur saisie à la main. Mes dépôts sont récents et mon activité publique reste modeste : je préfère l'afficher telle qu'elle est.
-*Live GitHub data, nothing typed by hand. My repositories are recent and public activity is modest; I would rather show it as it is.*
+Mes dépôts sont récents et mon activité publique reste modeste : je préfère l'afficher telle qu'elle est. Le graphique de contributions réel de GitHub est affiché sur ma page de profil, sous ce README.
+*My repositories are recent and public activity is modest; I would rather show it as it is. GitHub's own contribution graph appears on my profile page, below this README.*
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=brundon-ewanye&show_icons=true&hide_border=true&bg_color=071230&title_color=00e5ff&icon_color=2f6bff&text_color=b9cdf5" alt="GitHub stats" width="49%">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=brundon-ewanye&layout=compact&hide_border=true&bg_color=071230&title_color=00e5ff&text_color=b9cdf5" alt="Top languages" width="49%">
-
-<img src="https://ghchart.rshah.org/00e5ff/brundon-ewanye" alt="Contribution graph" width="100%">
-
-</div>
+| Dépôt / Repository | Dernière activité / Last activity |
+|---|---|
+| [infra-multisite-securisee](https://github.com/brundon-ewanye/infra-multisite-securisee) | ![dernier commit](https://img.shields.io/github/last-commit/brundon-ewanye/infra-multisite-securisee?style=flat-square&labelColor=071230&color=00e5ff&label=commit) |
+| [Supervision-infra-repartie](https://github.com/brundon-ewanye/Supervision-infra-repartie) | ![dernier commit](https://img.shields.io/github/last-commit/brundon-ewanye/Supervision-infra-repartie?style=flat-square&labelColor=071230&color=00e5ff&label=commit) |
+| [netops-mcp](https://github.com/brundon-ewanye/netops-mcp) | ![dernier commit](https://img.shields.io/github/last-commit/brundon-ewanye/netops-mcp?style=flat-square&labelColor=071230&color=00e5ff&label=commit) |
+| [azure-infra_stockage-supervision](https://github.com/brundon-ewanye/azure-infra_stockage-supervision) | ![dernier commit](https://img.shields.io/github/last-commit/brundon-ewanye/azure-infra_stockage-supervision?style=flat-square&labelColor=071230&color=00e5ff&label=commit) |
+| [admin-linux-rocky-docker-ia-dhcp](https://github.com/brundon-ewanye/admin-linux-rocky-docker-ia-dhcp) | ![dernier commit](https://img.shields.io/github/last-commit/brundon-ewanye/admin-linux-rocky-docker-ia-dhcp?style=flat-square&labelColor=071230&color=00e5ff&label=commit) |
 
 ---
 
