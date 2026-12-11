@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t d">
+  <title id="t">Brundon Ewanye - Infrastructure, Cybersecurity, DevOps, Cloud</title>
+  <desc id="d">Bannière sombre bleu nuit avec accents cyan : nom, positionnement et devise Design, Secure, Monitor, Automate.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#03060f"/>
+      <stop offset="0.55" stop-color="#071230"/>
+      <stop offset="1" stop-color="#0a1f4d"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00e5ff"/>
+      <stop offset="1" stop-color="#2f6bff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#00e5ff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#00e5ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1b3a7a" stroke-opacity="0.35" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <circle cx="1010" cy="110" r="190" fill="url(#glow)"/>
+
+  <!-- Réseau stylisé à droite : nœuds reliés, pulsation discrète -->
+  <g stroke="url(#accent)" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.9">
+    <path d="M820 230 L930 150 L1040 190 L1130 90" stroke-dasharray="6 8">
+      <animate attributeName="stroke-dashoffset" from="0" to="-56" dur="6s" repeatCount="indefinite"/>
+    </path>
+    <path d="M930 150 L960 60 L1070 70 L1130 90" stroke-dasharray="6 8">
+      <animate attributeName="stroke-dashoffset" from="0" to="-56" dur="8s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <g fill="#050b1a" stroke="#00e5ff" stroke-width="2">
+    <circle cx="820" cy="230" r="9"/>
+    <circle cx="930" cy="150" r="12"/>
+    <circle cx="1040" cy="190" r="9"/>
+    <circle cx="1130" cy="90" r="10"/>
+    <circle cx="960" cy="60" r="8"/>
+    <circle cx="1070" cy="70" r="8"/>
+  </g>
+  <circle cx="930" cy="150" r="12" fill="none" stroke="#00e5ff" stroke-opacity="0.6">
+    <animate attributeName="r" values="12;26;12" dur="4s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-opacity" values="0.6;0;0.6" dur="4s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Texte -->
+  <g font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="64" y="96" font-size="20" fill="#00e5ff" letter-spacing="4">PORTFOLIO D'INGÉNIERIE  ·  ENGINEERING PORTFOLIO</text>
+    <text x="64" y="170" font-size="68" font-weight="700" fill="#f2f7ff">Brundon Ewanye</text>
+    <rect x="64" y="190" width="120" height="4" rx="2" fill="url(#accent)"/>
+    <text x="64" y="232" font-size="24" fill="#b9cdf5">Infrastructure  ·  Cybersecurity  ·  DevOps  ·  Cloud</text>
+    <text x="64" y="268" font-size="20" fill="#7f9bd1">Design it. Secure it. Monitor it. Automate it.</text>
+  </g>
+</svg>

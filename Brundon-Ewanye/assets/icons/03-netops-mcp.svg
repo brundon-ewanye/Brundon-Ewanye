@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="NetOps MCP">
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="#071230" stroke="#1b3a7a"/>
+  <g fill="none" stroke="#00e5ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 10l18 10v24L32 54 14 44V20z"/><circle cx="32" cy="32" r="5"/><path d="M32 10v17M50 20L36 29M14 20l14 9"/>
+  </g>
+</svg>
